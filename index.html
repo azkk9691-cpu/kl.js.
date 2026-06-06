@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>az1k kalkulyator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="calculator" role="application" aria-label="Kalkulyator">
+
+    <!-- Brand -->
+    <div class="brand"><span>CALC</span> · X</div>
+
+    <!-- Display -->
+    <div class="display-wrap" aria-live="polite">
+      <div class="scanline"></div>
+      <div class="expression" id="expression"></div>
+      <div class="display"    id="display">0</div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="buttons">
+
+      <!-- Row 1 -->
+      <button class="btn fn"  data-action="clear"    aria-label="Tozalash">AC</button>
+      <button class="btn fn"  data-action="sign"     aria-label="Ishora o'zgartirish">+/−</button>
+      <button class="btn fn"  data-action="percent"  aria-label="Foiz">%</button>
+      <button class="btn op"  data-action="operator" data-value="÷" aria-label="Bo'lish">÷</button>
+
+      <!-- Row 2 -->
+      <button class="btn"     data-action="digit"    data-value="7">7</button>
+      <button class="btn"     data-action="digit"    data-value="8">8</button>
+      <button class="btn"     data-action="digit"    data-value="9">9</button>
+      <button class="btn op"  data-action="operator" data-value="×" aria-label="Ko'paytirish">×</button>
+
+      <!-- Row 3 -->
+      <button class="btn"     data-action="digit"    data-value="4">4</button>
+      <button class="btn"     data-action="digit"    data-value="5">5</button>
+      <button class="btn"     data-action="digit"    data-value="6">6</button>
+      <button class="btn op"  data-action="operator" data-value="-" aria-label="Ayirish">−</button>
+
+      <!-- Row 4 -->
+      <button class="btn"     data-action="digit"    data-value="1">1</button>
+      <button class="btn"     data-action="digit"    data-value="2">2</button>
+      <button class="btn"     data-action="digit"    data-value="3">3</button>
+      <button class="btn op"  data-action="operator" data-value="+" aria-label="Qo'shish">+</button>
+
+      <!-- Row 5 -->
+      <button class="btn zero" data-action="digit"   data-value="0" aria-label="Nol">0</button>
+      <button class="btn"      data-action="decimal" aria-label="Kasr nuqta">.</button>
+      <button class="btn eq"   data-action="equals"  aria-label="Natija">=</button>
+
+    </div>
+  </div>
+
+  <!-- ES module import -->
+  <script type="module" src="script.js"></script>
+
+</body>
+</html>
